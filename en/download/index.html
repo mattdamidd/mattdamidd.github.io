@@ -79,7 +79,23 @@
       <h1>Download Matt da Midd</h1>
       <p>Matt da Midd is free, without in-app purchases, subscriptions or ads.</p>
       <p>For iPhone and iPad.</p>
-      <p class="lead">Matt da Midd is not in the App Store yet. It is coming soon.</p>
+      <div id="release-soon">
+        <p class="lead">Matt da Midd comes to the App Store on December 23, 2026. The download link appears here on that day.</p>
+      </div>
+      <div id="release-available" hidden>
+        <div class="my-4">
+          <a href="https://apps.apple.com/app/id6837990563" class="btn btn-primary">Download on the App Store</a>
+        </div>
+        <p>Scan with your iPhone or iPad</p>
+        <img src="/images/app-store-qr.svg" alt="QR code for the App Store page of Matt da Midd" class="img-fluid" style="width: 200px" />
+      </div>
+      <script>(function () {
+    var release = new Date(2026, 11, 23);
+    if (new Date() >= release) {
+        document.getElementById('release-available').hidden = false;
+        document.getElementById('release-soon').hidden = true;
+    }
+})();</script>
     </div>
     <hr />
     <div class="py-3">
